@@ -1,6 +1,6 @@
 # Arabic (RTL) website checklist
 
-A practical checklist and a small CSS starter for adding Arabic to an existing left-to-right website. Written while building [NOORA](https://gozlink.com/demo/noora/), a bilingual Arabic/English demo you can switch between languages.
+A practical checklist and a small CSS starter for adding Arabic to an existing left-to-right website. Our own site is in both languages if you want to compare: [Arabic](https://gozlink.com/ar/) and [English](https://gozlink.com/en/).
 
 Full article with examples: [Making a website Arabic: 10 details a mirror button gets wrong](https://gozlink.com/en/arabic-website-rtl-checklist/)
 
